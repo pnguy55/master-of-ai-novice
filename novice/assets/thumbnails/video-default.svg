@@ -1,0 +1,8 @@
+ <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+   <title id="title">Video thumbnail</title>
+   <desc id="desc">Gray video placeholder with play icon</desc>
+   <rect width="640" height="360" fill="#e5e7eb"/>
+   <rect x="40" y="40" width="560" height="280" rx="24" fill="#ffffff"/>
+   <polygon points="290,140 290,220 360,180" fill="#0b5fff"/>
+   <text x="80" y="260" font-size="20" font-family="Arial, sans-serif" fill="#4b5563">Short lesson</text>
+ </svg>

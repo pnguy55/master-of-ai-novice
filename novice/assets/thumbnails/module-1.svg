@@ -1,0 +1,8 @@
+ <svg xmlns="http://www.w3.org/2000/svg" width="640" height="360" viewBox="0 0 640 360" role="img" aria-labelledby="title desc">
+   <title id="title">Module 1 thumbnail</title>
+   <desc id="desc">Soft blue background with module 1 label</desc>
+   <rect width="640" height="360" fill="#e8f0ff"/>
+   <rect x="40" y="40" width="560" height="280" rx="24" fill="#ffffff"/>
+   <text x="80" y="160" font-size="36" font-family="Arial, sans-serif" fill="#1f3c88">Module 1</text>
+   <text x="80" y="210" font-size="22" font-family="Arial, sans-serif" fill="#5a6b8c">Getting Started</text>
+ </svg>
