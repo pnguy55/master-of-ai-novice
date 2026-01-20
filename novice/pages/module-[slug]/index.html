@@ -1,0 +1,59 @@
+ <!DOCTYPE html>
+ <html lang="en" data-base="">
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="app-base" content="">
+     <title>Module</title>
+     <link rel="stylesheet" href="/assets/styles.css">
+   </head>
+   <body data-page="module">
+     <a class="skip-link" href="#main">Skip to content</a>
+     <header class="sticky-bar">
+       <div class="nav">
+         <a class="brand" href="/">Novice</a>
+         <div class="nav-actions">
+           <a class="btn btn-secondary" data-start-button href="/start/">Start Here</a>
+           <a class="btn btn-primary" data-buy-button href="/buy/">Buy ($7)</a>
+         </div>
+       </div>
+     </header>
+ 
+     <main id="main" class="container">
+       <div class="breadcrumb" id="breadcrumb">Novice Course -> Module</div>
+       <section class="hero">
+         <h1 id="module-title">Module</h1>
+         <p id="module-description" class="muted">Loading module...</p>
+         <p class="muted">You cannot break anything. Pause anytime.</p>
+         <p id="module-status" class="notice" hidden></p>
+         <div class="cta-row">
+           <a id="continue-button" class="btn btn-primary" href="#">Continue where I left off</a>
+         </div>
+       </section>
+ 
+       <section class="section">
+         <div class="progress-bar" id="progress-text">Video 1 of 1 (saved on this device)</div>
+       </section>
+ 
+       <section class="section">
+         <h2>Video lessons</h2>
+         <div id="video-list"></div>
+       </section>
+ 
+       <section class="section module-nav">
+         <a id="prev-module" class="btn btn-secondary" href="#">Previous Module</a>
+         <a id="next-module" class="btn btn-secondary" href="#">Next Module</a>
+       </section>
+     </main>
+ 
+     <footer class="footer">
+       <div class="container footer-links">
+         <a href="mailto:support@master-of-ai.com">Contact</a>
+         <a href="/help/#privacy">Privacy</a>
+         <a href="/help/#terms">Terms</a>
+       </div>
+     </footer>
+ 
+     <script src="/assets/app.js" defer></script>
+   </body>
+ </html>

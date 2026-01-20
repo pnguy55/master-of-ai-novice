@@ -1,0 +1,65 @@
+ <!DOCTYPE html>
+ <html lang="en" data-base="">
+   <head>
+     <meta charset="UTF-8">
+     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+     <meta name="app-base" content="">
+     <title>Watch Video</title>
+     <link rel="stylesheet" href="/assets/styles.css">
+   </head>
+   <body data-page="video">
+     <a class="skip-link" href="#main">Skip to content</a>
+     <header class="sticky-bar">
+       <div class="nav">
+         <a class="brand" href="/">Novice</a>
+         <div class="nav-actions">
+           <a class="btn btn-secondary" data-start-button href="/start/">Start Here</a>
+           <a class="btn btn-primary" data-buy-button href="/buy/">Buy ($7)</a>
+         </div>
+       </div>
+     </header>
+ 
+     <main id="main" class="container">
+       <section class="hero">
+         <a id="back-to-module" class="pill" href="#">Back to Module</a>
+         <h1 id="video-title">Video title</h1>
+         <p id="video-description" class="muted">Short description</p>
+       </section>
+ 
+       <section class="section">
+         <video id="video-player" class="video-player" controls playsinline></video>
+         <p class="instruction">Tap play. Turn phone sideways for bigger view.</p>
+         <p id="video-notice" class="notice" hidden></p>
+       </section>
+ 
+       <section class="section big-actions">
+         <a id="next-video" class="btn btn-primary" href="#">Next Video</a>
+         <a id="prev-video" class="btn btn-secondary" href="#">Previous Video</a>
+         <button id="mark-watched" class="btn btn-tertiary" type="button">Mark as watched</button>
+       </section>
+ 
+       <section class="section">
+         <details>
+           <summary>Help</summary>
+           <p>No sound? Tap the speaker icon.</p>
+           <p>Fullscreen? Tap the fullscreen icon.</p>
+         </details>
+       </section>
+ 
+       <section id="end-card" class="end-card">
+         <h2>Nice job. Ready for the next one?</h2>
+         <a id="end-next" class="btn btn-primary" href="#">Next Video</a>
+       </section>
+     </main>
+ 
+     <footer class="footer">
+       <div class="container footer-links">
+         <a href="mailto:support@master-of-ai.com">Contact</a>
+         <a href="/help/#privacy">Privacy</a>
+         <a href="/help/#terms">Terms</a>
+       </div>
+     </footer>
+ 
+     <script src="/assets/app.js" defer></script>
+   </body>
+ </html>

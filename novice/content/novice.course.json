@@ -1,0 +1,13 @@
+ {
+   "product_id": "novice",
+   "product_name": "Novice: AI Basics",
+   "price": 7,
+   "currency": "USD",
+   "primary_cta_text": "Start Here",
+   "default_start_url": "/module-1/video-1/",
+   "support_email": "support@master-of-ai.com",
+   "modules": [
+     "module-1",
+     "module-2"
+   ]
+ }
